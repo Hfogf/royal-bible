@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Créer un compte</title>
+
+<!-- ✅ DESIGN SYSTEM + GLOBAL STYLES -->
+<link rel="stylesheet" href="design-system.css">
+<link rel="stylesheet" href="global.css">
+
+<!-- ✅ PAGE-SPECIFIC CSS -->
+<link rel="stylesheet" href="login.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="top">
+
+<div class="logo">
+
+📖
+
+</div>
+
+<h1>Créer un compte</h1>
+
+</div>
+
+<form id="registerForm">
+
+<input
+type="text"
+id="name"
+placeholder="Nom complet"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Adresse e-mail"
+required>
+
+<input
+type="password"
+id="password"
+placeholder="Mot de passe"
+required>
+
+<input
+type="password"
+id="passwordConfirm"
+placeholder="Confirmer le mot de passe"
+required>
+
+<button type="submit">
+
+Créer le compte
+
+</button>
+
+</form>
+
+</div>
+
+<!-- ✅ SCRIPTS IN ORDER -->
+<script src="bible-config.js"></script>
+<script src="api-service.js"></script>
+<script src="data-manager.js"></script>
+<script src='theme-manager.js'></script>
+<script src="register.js"></script>
+
+</body>
+
+</html>

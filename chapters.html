@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Chapitres</title>
+
+<!-- ✅ DESIGN SYSTEM + GLOBAL STYLES -->
+<link rel="stylesheet" href="design-system.css">
+<link rel="stylesheet" href="global.css">
+
+<!-- ✅ PAGE-SPECIFIC CSS -->
+<link rel="stylesheet" href="chapters.css">
+</head>
+
+<body>
+
+<header class="page-header">
+  <div class="page-actions">
+    <button class="btn btn-outline btn-small btn-back" onclick="history.back()" aria-label="Retour">←</button>
+    <button class="btn btn-outline btn-small btn-home" onclick="window.location='home.html'" aria-label="Accueil">🏠</button>
+  </div>
+  <h2 id="bookTitle">📖 Livre</h2>
+<p>Sélectionnez un chapitre</p>
+</header>
+
+<section id="chapters" class="grid"></section>
+
+<!-- ✅ SCRIPTS IN ORDER -->
+<script src="bible-config.js"></script>
+<script src="api-service.js"></script>
+<script src="data-manager.js"></script>
+<script src='theme-manager.js'></script>
+<script src="chapters.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,64 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f7fb;
+}
+
+header{
+background:#1565c0;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.searchBox{
+padding:15px;
+}
+
+.searchBox input{
+width:100%;
+padding:12px;
+border-radius:25px;
+border:none;
+outline:none;
+box-shadow:0 5px 10px rgba(0,0,0,.1);
+}
+
+.sectionTitle{
+padding:10px 20px;
+font-weight:bold;
+color:#1565c0;
+margin-top:10px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+padding:15px;
+}
+
+.book{
+background:white;
+padding:18px;
+border-radius:15px;
+text-align:center;
+cursor:pointer;
+box-shadow:0 5px 10px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.book:hover{
+transform:scale(1.05);
+}
+
+.book i{
+font-size:22px;
+color:#1565c0;
+margin-bottom:8px;
+}

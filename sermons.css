@@ -1,0 +1,45 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f7fb;
+}
+
+header{
+background:#1565c0;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+#list{
+padding:15px;
+}
+
+.card{
+background:white;
+padding:15px;
+margin-bottom:12px;
+border-radius:12px;
+box-shadow:0 5px 10px rgba(0,0,0,.08);
+cursor:pointer;
+transition:.2s;
+}
+
+.card:hover{
+transform:scale(1.02);
+}
+
+.card h3{
+color:#1565c0;
+margin-bottom:8px;
+}
+
+.card p{
+color:#555;
+font-size:14px;
+}

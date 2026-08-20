@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Royal Bible</title>
+
+<!-- ✅ DESIGN SYSTEM + GLOBAL STYLES -->
+<link rel="stylesheet"
+href="design-system.css">
+<link rel="stylesheet"
+href="global.css">
+
+<!-- ✅ PAGE-SPECIFIC CSS -->
+<link rel="stylesheet"
+href="home.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="welcome">
+
+<h2>Bonjour 👋</h2>
+
+<p id="username"></p>
+
+</div>
+
+<div class="profile">
+
+<i class="fa-solid fa-user"></i>
+
+</div>
+
+</header>
+
+<section class="verseDay">
+
+<h3>Verset du Jour</h3>
+
+<p id="verse">
+
+Chargement...
+
+</p>
+
+<span id="reference"></span>
+
+</section>
+
+<section class="search">
+
+<input
+
+type="text"
+
+placeholder="Rechercher un verset..."
+
+id="searchBox">
+
+<i class="fa-solid fa-search"></i>
+
+</section>
+
+<section class="menu">
+
+<div class="card" onclick="location.href='books.html'">
+
+<i class="fa-solid fa-book-bible"></i>
+
+<h4>Bible</h4>
+
+</div>
+
+<div class="card" onclick="location.href='favorites.html'">
+
+<i class="fa-solid fa-heart"></i>
+
+<h4>Favoris</h4>
+
+</div>
+
+<div class="card" onclick="location.href='notes.html'">
+
+<i class="fa-solid fa-note-sticky"></i>
+
+<h4>Notes</h4>
+
+</div>
+
+<div class="card" onclick="location.href='thoughts.html'">
+
+<i class="fa-solid fa-lightbulb"></i>
+
+<h4>Pensée</h4>
+
+</div>
+
+<div class="card" onclick="location.href='sermons.html'">
+
+<i class="fa-solid fa-church"></i>
+
+<h4>Prédications</h4>
+
+</div>
+
+<div class="card" onclick="location.href='settings.html'">
+
+<i class="fa-solid fa-gear"></i>
+
+<h4>Réglages</h4>
+
+</div>
+
+</section>
+
+<nav>
+
+<div class="active">
+
+<i class="fa-solid fa-house"></i>
+
+</div>
+
+<div onclick="location.href='search.html'">
+
+<i class="fa-solid fa-search"></i>
+
+</div>
+
+<div onclick="location.href='books.html'">
+
+<i class="fa-solid fa-book"></i>
+
+</div>
+
+<div onclick="location.href='profile.html'">
+
+<i class="fa-solid fa-user"></i>
+
+</div>
+
+</nav>
+
+<!-- ✅ SCRIPTS IN ORDER -->
+<script src="bible-config.js"></script>
+<script src="api-service.js"></script>
+<script src="data-manager.js"></script>
+<script src='theme-manager.js'></script>
+<script src="home.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Recherche Bible</title>
+
+<!-- ✅ DESIGN SYSTEM + GLOBAL STYLES -->
+<link rel="stylesheet" href="design-system.css">
+<link rel="stylesheet" href="global.css">
+
+<!-- ✅ PAGE-SPECIFIC CSS -->
+<link rel="stylesheet" href="search.css">
+</head>
+
+<body>
+
+<header class="page-header">
+  <div class="page-actions">
+    <button class="btn btn-outline btn-small btn-back" onclick="history.back()" aria-label="Retour">←</button>
+    <button class="btn btn-outline btn-small btn-home" onclick="window.location='home.html'" aria-label="Accueil">🏠</button>
+  </div>
+  <h2>🔎 Recherche</h2>
+</header>
+
+<section class="searchBox">
+<input type="text" id="input" placeholder="Rechercher un verset, mot, livre...">
+</section>
+
+<section class="search-status-container">
+  <p id="searchStatus" class="searchStatus"></p>
+</section>
+
+<section id="results"></section>
+
+<!-- ✅ SCRIPTS IN ORDER -->
+<script src="bible-config.js"></script>
+<script src="api-service.js"></script>
+<script src="data-manager.js"></script>
+<script src='theme-manager.js'></script>
+<script src="search.js"></script>
+
+</body>
+</html>
+

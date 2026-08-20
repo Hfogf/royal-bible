@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lecture Prédication</title>
+
+<!-- ✅ DESIGN SYSTEM + GLOBAL STYLES -->
+<link rel="stylesheet" href="design-system.css">
+<link rel="stylesheet" href="global.css">
+<link rel="stylesheet" href="sermons.css">
+
+</head>
+
+<body>
+
+<header class="page-header">
+  <div class="page-actions">
+    <button class="btn btn-outline btn-small btn-back" onclick="history.back()" aria-label="Retour">←</button>
+    <button class="btn btn-outline btn-small btn-home" onclick="window.location='home.html'" aria-label="Accueil">🏠</button>
+  </div>
+  <h2>🎙️ Prédication</h2>
+</header>
+
+<section class="card">
+<h1 id="title">Chargement...</h1>
+<p id="content">Chargement du contenu...</p>
+</section>
+
+<!-- ✅ SCRIPTS IN ORDER -->
+<script src="bible-config.js"></script>
+<script src="api-service.js"></script>
+<script src="data-manager.js"></script>
+<script src='theme-manager.js'></script>
+<script>
+// ✅ Afficher la prédication sélectionnée
+try {
+  const sermon = JSON.parse(localStorage.getItem("selectedSermon"));
+
+  if (!sermon) {
+    document.getElementById("title").textContent = "❌ Prédication non trouvée";
+    document.getElementById("content").textContent = "Veuillez sélectionner une prédication valide.";
+  } else {
+    document.getElementById("title").textContent = sermon.title;
+    document.getElementById("content").textContent = sermon.content;
+  }
+} catch (error) {
+  console.error("Error loading sermon:", error);
+  document.getElementById("title").textContent = "❌ Erreur";
+  document.getElementById("content").textContent = "Erreur lors du chargement de la prédication.";
+}
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
